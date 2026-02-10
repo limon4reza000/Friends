@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>friends.com</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body class="bg-[#f4fbfd]">
+    <header>
+        <nav id="navbar" class="fixed top-0 left-0 z-50 w-full
+           bg-white/70 backdrop-blur-lg
+           transition-all duration-300">
+            <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
+                <img class="w-28 sm:w-36 cursor-pointer" src="./assets/friendsZone logo.png" alt="Logo" />
+
+                <button class="btn rounded-full bg-[#cc1a36] text-white">
+                    Explore Memories
+                </button>
+            </div>
+        </nav>
+
+        <!-- spacer (important for fixed nav) -->
+        <div class="h-[72px]"></div>
+    </header>
+
+    <main class="main w-full max-w-7xl mx-auto px-4">
+        <!-- Banner Section -->
+        <section class="mt-5 mb-8">
+            <div class="w-full mx-auto">
+                <div class="carousel w-full overflow-hidden">
+                    <div id="slide1" class="carousel-item relative w-full h-full">
+                        <img class="w-full h-[220px] sm:h-[300px] md:h-[480px] object-cover rounded-lg shadow-l"
+                            src="./assets/friends banner.png" alt="Banner 1">
+                        <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 justify-between">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Notice board -->
+        <section class="my-2">
+            <div class="rounded-xl bg-[#cc1a36] shadow-lg p-6 text-white">
+                <div class="flex items-start gap-3">
+                    <i class="fa-solid fa-book-open text-3xl mt-1"></i>
+                    <div>
+                        <h2 class="text-3xl font-extrabold">স্মৃতির পাতা!</h2>
+                        <p class="mt-2 text-sm opacity-90 text-justify">
+                            প্রতিটি বন্ধুত্বের পেছনে লুকিয়ে থাকে অসংখ্য গল্প—কখনো অজানা হাসি, কখনো না বলা কষ্ট, আবার
+                            কখনো এমন কিছু মুহূর্ত, যা সময়ের সাথে হারিয়ে গেলেও মনে থেকে যায় আজীবন। এই জায়গাটা স্মৃতির
+                            জন্য, যেখানে একসাথে কাটানো দিনগুলো আবার ফিরে আসে মনে।
+                            <br>
+                            <br>
+
+                            এখানে আছে স্কুলের বেঞ্চে বসে হাসাহাসি, কলেজের ক্যান্টিনে কাটানো অলস সময়, আর বিশ্ববিদ্যালয়ের
+                            দিনগুলোতে ভাগ করে নেওয়া স্বপ্ন আর দুশ্চিন্তা। সময় বদলায়, মানুষ বদলায়, জীবন এগিয়ে যায়—কিন্তু
+                            এই স্মৃতিগুলো আজও আমাদের ভেতরে ঠিক আগের মতোই বেঁচে থাকে।
+                            <br>
+                            <br>
+
+                            কখনো কোনো নাম, কোনো ছবি, কিংবা ছোট একটা কথা মনে করিয়ে দেয় সেই মানুষগুলোর কথা, যারা একসময়
+                            আমাদের জীবনের সবচেয়ে গুরুত্বপূর্ণ অংশ ছিল। এই পাতাগুলো সেই না বলা গল্পগুলোকে আবার জীবন্ত
+                            তোলে—যাতে আমরা ভুলে না যাই, আমরা কোথা থেকে এসেছি, আর কারা আমাদের সেই মানুষটি হতে সাহায্য
+                            করেছে।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- School Memories video Section -->
+        <section class="my-10 mb">
+            <div class="mx-auto max-w-5xl">
+                <div class="mb-5 text-center">
+                    <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                        School Memories
+                    </h2>
+                    <p class="mt-2 text-base text-gray-500">
+                        Those days that made us who we are today
+                    </p>
+                </div>
+                <div
+                    class="overflow-hidden rounded-xl bg-white shadow-xl ring-1 ring-gray-100 hover:shadow-xl transition">
+                    <div class="w-full h-[220px] sm:h-[420px]">
+                        <iframe class="w-full h-full"
+                            src="https://www.youtube.com/embed/1geUKdmBMsU?autoplay=1&mute=1&loop=1&playlist=1geUKdmBMsU"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <div class="px-6 py-4">
+                        <p class="text-sm text-gray-600 text-justify">
+                            ক্লাসরুমের অবিস্মরণীয় হাসি, বন্ধুত্ব এবং মুহুর্তগুলির এক ঝলক যা এখনও আমাদের হৃদয়ে বাস করে।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <div class="mt-10 text-center">
+            <h2 class="text-3xl font-black text-gray-900 sm:text-4xl">
+                Years of Togetherness
+            </h2>
+            <p class="mt-2 text-sm text-gray-500">
+                A quick snapshot of our friendship journey
+            </p>
+        </div>
+
+        <div class="stats stats-horizontal w-full border border-gray-100 shadow-lg mt-3 mb-6 overflow-x-auto">
+            <div class="stat min-w-[140px]">
+                <div class="stat-title">Total Friends</div>
+                <div class="stat-value text-[#cc1a36]">48</div>
+            </div>
+
+            <div class="stat min-w-[180px]">
+                <div class="stat-title">Category</div>
+                <select
+                    class="select select-sm select-bordered w-full !outline-none !ring-0 !ring-offset-0 focus:!outline-none focus:!ring-0 focus:!ring-offset-0 focus:!shadow-none">
+                    <option disabled selected>Choose</option>
+                    <option>University (2023-running)</option>
+                    <option>College (2020-2022)</option>
+                    <option>School (2014-2020)</option>
+                </select>
+            </div>
+
+            <div class="stat min-w-[140px]">
+                <div class="stat-title">Years Active</div>
+                <div class="stat-value">15</div>
+            </div>
+
+            <div class="stat min-w-[140px]">
+                <div class="stat-title">Memories</div>
+                <div class="stat-value">120+</div>
+            </div>
+
+        </div>
+
+
+        <!-- old photo thumbnail -->
+        <div class="my-5 text-center">
+            <h2 class="mt-9 text-3xl font-black sm:text-4xl">
+                <span class="text-[#cc1a36]">O</span>ld <span class="text-[#cc1a36]">M</span>emories<span
+                    class="text-[#cc1a36]">!</span>
+            </h2>
+        </div>
+        <div class="mt-6 flex gap-2 overflow-x-auto pb-3 snap-x snap-mandatory">
+            <!-- Image 1 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 1.jpeg" alt="Memory 1" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 2 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 2.jpeg" alt="Memory 2" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 3 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 3.jpeg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 4 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 4.jpeg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 5 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 5.jpeg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 6 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 6.jpeg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 7 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 7.jpeg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 8 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 8.jpeg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 9 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 9.jpeg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 10 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 10.jpg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 11 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 11.jpg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 12 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 12.jpg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 13 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 13.jpg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 14 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 14.jpg" alt="Memory 14" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 15 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/photo 15.jpg" alt="Memory 15" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+        </div>
+
+        <!-- teacher's section -->
+        <div class="border border-[#cc1a36] bg-[#cc1a3615] rounded-xl p-4 mt-10">
+            <div class="my-2 text-center">
+                <h2 class="mt-2 flex items-center justify-center gap-2 text-3xl font-black text-gray-900 sm:text-4xl">
+                    <img src="./assets/teacher.png" alt="teacher icon" class="h-10 w-10" />
+                    Honorable Teachers
+                </h2>
+                <p class="mt-2 text-sm text-gray-500 italic">
+                    From classrooms to life lessons — forever grateful
+                </p>
+            </div>
+            <!-- Buttons -->
+            <div class="mt-6 flex flex-col md:flex-row gap-3 w-full max-w-4xl mx-auto justify-center">
+                <a href="#" class="btn rounded-full w-full gap-2 text-white font-normal justify-center flex items-center bg-gradient-to-r from-[#cc1a36] to-[#b1162f] hover:from-[#b1162f] hover:to-[#4ecafc]
+                hover:shadow-lg hover:-translate-y-[1px] transition-all duration-300">
+                    <img src="./assets/education.png" alt="education icon" class="h-5 w-5 brightness-0 invert" />
+                    School Teachers
+                </a>
+            </div>
+        </div>
+
+        <!-- Friends History -->
+        <div class="mt-14 mb-16 w-full max-w-7xl mx-auto
+            grid grid-cols-[1fr_auto] items-center gap-6">
+            <div>
+                <h2 class="text-3xl font-black text-gray-900 sm:text-4xl whitespace-nowrap">
+                    Friends <span class="text-[#cc1a36]">History</span>
+                </h2>
+                <p class="mt-2 text-sm text-gray-500 whitespace-nowrap">
+                    Select a category to explore memories
+                </p>
+            </div>
+            <!-- search bar -->
+            <div class="w-32 p-2">
+                <input type="text" placeholder="Search friend..."
+                    class="w-full bg-transparent border-0 border-b border-gray-300 py-1.5 text-sm text-gray-700 focus:border-[#cc1a36] focus:outline-none" />
+            </div>
+        </div>
+
+        <!-- Sample card section -->
+        <section>
+            <p
+                class="inline-flex items-center rounded-lg bg-[#cc1a3615] px-3 py-1.5 text-lg font-bold text-gray-800 shadow-sm">
+                <span class="text-[#cc1a36]">Pre</span><span>view</span>
+            </p>
+
+            <div class="mt-4 mx-auto grid max-w-4xl grid-cols-3 gap-3 place-items-center">
+                <!-- Card 1 -->
+                <div class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/shahnaz.JPG.jpeg" alt="Kh Shahnaz"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                        Kh Shahnaz
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        HSC ’22
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/tanjil.JPG.jpeg" alt="Tanjil Ahmed"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                        Tanjil Ahmed
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        HSC ’22
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/zafor.jpeg" alt="Abu Zafor"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                        Abu Zafor
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        Uni ’23 – Present
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Friends btn -->
+        <div class="mt-6 flex flex-col md:flex-row gap-3 w-full max-w-4xl mx-auto justify-center">
+            <a href="#"
+                class="btn rounded-full w-full md:w-72 gap-2 bg-[#cc1a36] text-white font-normal justify-center">
+                <i class="fa-solid fa-school"></i>
+                School Friends
+            </a>
+
+            <a href="#" class="btn rounded-full w-full md:w-72 gap-2 justify-center
+         border-2 border-[#cc1a36] bg-white text-[#cc1a36]
+         hover:bg-[#cc1a36] hover:text-white font-normal hover:shadow-lg
+         transition-all duration-300">
+                <i class="fa-solid fa-building-columns"></i>
+                College Friends
+            </a>
+
+            <a href="#" class="btn rounded-full w-full md:w-72 gap-2 justify-center
+         bg-[#cc1a3615] text-[#cc1a36] border border-[#cc1a3630]
+         hover:bg-[#cc1a36] hover:text-white font-normal hover:shadow-xl
+         transition-all duration-300">
+                <i class="fa-solid fa-graduation-cap"></i>
+                University Friends
+            </a>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main bg-[#07123f] text-white mt-10">
+        <!-- Top Footer -->
+        <div class="w-full max-w-7xl mx-auto px-4 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+                <!-- Left: Stay Connected -->
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold tracking-wide uppercase">
+                        FRIENDZONE MEMORIES
+                    </h2>
+
+                    <div class="mt-4 space-y-1 text-sm text-white/80 font-thin leading-7">
+                        <p>A home for school, college & university friends <br>
+                            Relive moments, share stories and stay connected
+                        </p>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <h2 class="text-sm font-semibold tracking-widest uppercase text-white/80 mt-6">
+                        Follow & Connect
+                    </h2>
+                    <div class="mt-2 flex gap-2">
+                        <a class="btn btn-outline border-none btn-circle btn-md text-white bg-white/5 hover:bg-white/20 hover:ring-2 hover:ring-white/30 transition-all duration-300"
+                            href="https://www.facebook.com/share/1DGvsufD9N/?mibextid=wwXIfr" target="_blank"
+                            rel="noopener noreferrer">
+                            <img src="./assets/facebook.png" alt="Facebook" class="w-9 h-9 object-contain" />
+                        </a>
+
+                        <a class="btn btn-outline border-none btn-circle btn-md text-white bg-white/5 hover:bg-pink-500/30 hover:ring-2 hover:ring-pink-400/40 transition-all duration-300"
+                            href="https://www.instagram.com/limon4reza000?igsh=MXJxMjliem9rNmxtaQ%3D%3D&utm_source=qr"
+                            target="_blank" rel="noopener noreferrer">
+                            <img src="./assets/instagram.png" alt="Instagram" class="w-9 h-9 object-contain" />
+                        </a>
+
+                        <a class="btn btn-outline border-none btn-circle btn-md text-white bg-white/5 hover:bg-emerald-500/30 hover:ring-2 hover:ring-emerald-400/40 transition-all duration-300"
+                            href="mailto:limon4reza000@gmail.com">
+                            <img src="./assets/email.png" alt="Email" class="w-9 h-9 object-contain" />
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Support Center -->
+                <div class="md:flex md:justify-end">
+                    <div class="w-full md:w-[420px] border border-white/25 rounded-xl p-5 bg-white/5">
+                        <h2
+                            class="text-2xl md:text-3xl font-extrabold tracking-wide uppercase text-center md:text-right">
+                            COMMUNITY HUB
+                        </h2>
+                        <p class="text-sm opacity-70 mt-2 text-center md:text-right">
+                            Join our official friends groups and stay connected.
+                        </p>
+
+                        <!-- grp-1 whatsApp-->
+                        <div
+                            class="mt-8 flex items-center gap-4 border border-white/20 rounded-xl p-4 bg-transparent hover:bg-white/10 hover:border-white/40 transition">
+                            <div
+                                class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-green-400">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            </div>
+
+                            <div class="flex-1">
+                                <p class="font-normal text-base">
+                                    WhatsApp Group
+                                </p>
+                                <p class="text-sm font-thin opacity-40">
+                                    Quick chat & instant updates
+                                </p>
+                            </div>
+
+                            <a href="https://chat.whatsapp.com/FZiltJvizIaAtRuy0Qt1xR" target="_blank"
+                                class="btn btn-sm border-0 text-white font-normal bg-gradient-to-r from-green-500 to-emerald-400 hover:from-emerald-400 hover:to-green-500 shadow-md hover:shadow-lg transition-all duration-300">
+                                Join Now →
+                            </a>
+                        </div>
+
+                        <!-- grp-2 Messenger-->
+                        <div
+                            class="mt-4 flex items-center gap-4 border border-white/20 rounded-xl p-4 bg-transparent hover:bg-white/10 hover:border-white/40 transition">
+                            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+                                <img src="./assets/messenger-icon.png" alt="Messenger" class="w-6 h-6 object-contain" />
+                            </div>
+
+                            <div class="flex-1">
+                                <p class="font-normal text-base">
+                                    Messenger Group
+                                </p>
+                                <p class="text-sm opacity-40">
+                                    Share photos, stories & memories
+                                </p>
+                            </div>
+
+                            <a href="https://m.me/j/AbZYAaHbG-ixSAQZ/" target="_blank"
+                                class="btn btn-sm border-0 bg-gradient-to-r from-blue-500 to-sky-400 hover:from-sky-400 hover:to-blue-500 shadow-md hover:shadow-lg transition-all duration-300">
+                                Join Now →
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Copyright Bar -->
+        <div class="border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 py-4 text-center text-base text-white/80">
+                © FriendZone 2026 • Developed by <span class="whitespace-nowrap font-normal text-lg">Limon Reza</span>
+
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
