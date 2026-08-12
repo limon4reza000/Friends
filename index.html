@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>friends.com</title>
+    <title>FriendZone Memories</title>
+    <link rel="icon" href="">
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./style.css">
@@ -16,16 +17,21 @@
         <nav id="navbar" class="fixed top-0 left-0 z-50 w-full
            bg-white/70 backdrop-blur-lg
            transition-all duration-300">
-            <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
-                <img class="w-28 sm:w-36 cursor-pointer" src="./assets/friendsZone logo.png" alt="Logo" />
+            <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
+                <a href="./index.html">
+                    <img class="w-32 sm:w-36 cursor-pointer" src="./assets/b-2020.png" alt="Logo" />
+                </a>
 
-                <button class="btn rounded-full bg-[#cc1a36] text-white">
+                <button id="btn-explore" class="btn border-none rounded-full bg-[#cc1a36] text-white">
                     Explore Memories
                 </button>
+                <!-- <a href="/explore.html" class="btn rounded-full bg-[#cc1a36] text-white">
+                    Explore Memories
+                </a> -->
+
             </div>
         </nav>
 
-        <!-- spacer (important for fixed nav) -->
         <div class="h-[72px]"></div>
     </header>
 
@@ -34,44 +40,230 @@
         <section class="mt-5 mb-8">
             <div class="w-full mx-auto">
                 <div class="carousel w-full overflow-hidden">
+
                     <div id="slide1" class="carousel-item relative w-full h-full">
-                        <img class="w-full h-[220px] sm:h-[300px] md:h-[480px] object-cover rounded-lg shadow-l"
-                            src="./assets/friends banner.png" alt="Banner 1">
+
+                        <!-- Banner Image -->
+                        <img class="w-full h-[220px] sm:h-[300px] md:h-[480px] object-cover rounded-lg shadow-lg"
+                            src="./assets/banner.jpeg" alt="Banner" />
+
+                        <!-- Overlay -->
+                        <div class="absolute inset-0 rounded-lg bg-black/55">
+                        </div>
+
+                        <!-- Center Text -->
+                        <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
+
+                            <h2 class="text-2xl sm:text-3xl md:text-5xl font-black text-white drop-shadow-lg">
+                                Welcome to Batch 2020
+                            </h2>
+
+                            <p class="mt-2 text-sm sm:text-base md:text-xl text-white/90 max-w-xl drop-shadow">
+                                Relive the moments, smiles, and stories we’ll never forget.
+                            </p>
+
+                        </div>
+
                         <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 justify-between">
                         </div>
+
                     </div>
 
                 </div>
             </div>
         </section>
 
+        <!-- photo gallery & thumbnail -->
+        <div class="my-5 text-center">
+            <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                Photo Gallery
+            </h2>
+            <p class="mt-1 text-sm text-gray-500 italic">
+                Golden moments, captured forever in frames.
+            </p>
+        </div>
+        <div class="mt-6 mb-8 flex gap-2 overflow-x-auto pb-3 snap-x snap-mandatory">
+            <!-- Image 1 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 1.jpeg" alt="photo 1" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 2 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 2.jpeg" alt="photo 2" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 3 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 3.jpeg" alt="photo 3" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 4 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 4.jpeg" alt="photo 4" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 5 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 5.jpeg" alt="photo 5" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 6 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 6.jpeg" alt="photo 6" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 7 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 7.jpeg" alt="photo 7" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 8 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 8.jpeg" alt="photo 8" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 9 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 9.jpeg" alt="photo 9" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 10 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 10.jpeg" alt="photo 10" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 11 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 11.jpeg" alt="photo 11" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 12 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 12.jpeg" alt="photo 12" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 13 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 13.jpeg" alt="photo 13" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 14 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 14.jpeg" alt="photo 14" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 15 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 15.jpeg" alt="photo 15" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 16 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 16.jpeg" alt="photo 16" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 17 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 17.jpeg" alt="photo 17" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 18 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 19.jpeg" alt="photo 19" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 20 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 20.jpeg" alt="photo 20" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 21 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 21.jpeg" alt="photo 21" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 22 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 22.jpeg" alt="photo 22" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 23 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 23.jpeg" alt="photo 23" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 24 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 24.jpeg" alt="photo 24" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 25 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 25.jpeg" alt="photo 25" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 26 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./photo-gallery/photo 26.jpeg" alt="photo 26" class="gallery-img w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+        </div>
+
         <!-- Notice board -->
-        <section class="my-2">
+        <section class="my-6">
             <div class="rounded-xl bg-[#cc1a36] shadow-lg p-6 text-white">
-                <div class="flex items-start gap-3">
-                    <i class="fa-solid fa-book-open text-3xl mt-1"></i>
-                    <div>
-                        <h2 class="text-3xl font-extrabold">স্মৃতির পাতা!</h2>
-                        <p class="mt-2 text-sm opacity-90 text-justify">
-                            প্রতিটি বন্ধুত্বের পেছনে লুকিয়ে থাকে অসংখ্য গল্প—কখনো অজানা হাসি, কখনো না বলা কষ্ট, আবার
-                            কখনো এমন কিছু মুহূর্ত, যা সময়ের সাথে হারিয়ে গেলেও মনে থেকে যায় আজীবন। এই জায়গাটা স্মৃতির
-                            জন্য, যেখানে একসাথে কাটানো দিনগুলো আবার ফিরে আসে মনে।
-                            <br>
-                            <br>
 
-                            এখানে আছে স্কুলের বেঞ্চে বসে হাসাহাসি, কলেজের ক্যান্টিনে কাটানো অলস সময়, আর বিশ্ববিদ্যালয়ের
-                            দিনগুলোতে ভাগ করে নেওয়া স্বপ্ন আর দুশ্চিন্তা। সময় বদলায়, মানুষ বদলায়, জীবন এগিয়ে যায়—কিন্তু
-                            এই স্মৃতিগুলো আজও আমাদের ভেতরে ঠিক আগের মতোই বেঁচে থাকে।
-                            <br>
-                            <br>
-
-                            কখনো কোনো নাম, কোনো ছবি, কিংবা ছোট একটা কথা মনে করিয়ে দেয় সেই মানুষগুলোর কথা, যারা একসময়
-                            আমাদের জীবনের সবচেয়ে গুরুত্বপূর্ণ অংশ ছিল। এই পাতাগুলো সেই না বলা গল্পগুলোকে আবার জীবন্ত
-                            তোলে—যাতে আমরা ভুলে না যাই, আমরা কোথা থেকে এসেছি, আর কারা আমাদের সেই মানুষটি হতে সাহায্য
-                            করেছে।
-                        </p>
-                    </div>
+                <!-- Icon + Title -->
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-book-open text-3xl"></i>
+                    <h2 class="text-3xl font-extrabold">স্মৃতির পাতা!</h2>
                 </div>
+
+                <!-- Description -->
+                <p class="mt-4 text-xs sm:text-base opacity-95 leading-relaxed text-justify">
+                    প্রতিটি স্কুল বন্ধুত্বের পেছনে লুকিয়ে থাকে অসংখ্য না বলা গল্প—কিছু দুষ্টুমি, কিছু হাসি, কিছু
+                    অভিমান, আর কিছু মুহূর্ত যা কখনো ভুলে থাকা যায় না। স্কুলের বেঞ্চ, মাঠ, টিফিন টাইম—সবকিছুই আজ
+                    স্মৃতির মতো বেঁচে আছে। <br><br>
+
+                    স্কুলের দিনগুলোতে বন্ধুরাই ছিল আমাদের সবচেয়ে আপন মানুষ। আর কিছু স্যার/ম্যাম ছিলেন, যাদের বকা, আদর
+                    আর শেখানো কথা আজও মনে সাহস হয়ে থাকে। তারা শুধু শিক্ষক/শিক্ষিকাই না, আমাদের শৈশবের একটা বড়
+                    অংশ।<br><br>
+
+                    আজ সময় বদলে গেছে, সবাই আলাদা পথে। তবুও স্কুলের কথা মনে হলেই মনে পড়ে যায় সেই বন্ধুদের মুখ, আর
+                    সেই স্যারদের কণ্ঠ—যারা একসময় আমাদের পুরো পৃথিবী ছিল।
+                </p>
+
             </div>
         </section>
 
@@ -118,186 +310,299 @@
         <div class="stats stats-horizontal w-full border border-gray-100 shadow-lg mt-3 mb-6 overflow-x-auto">
             <div class="stat min-w-[140px]">
                 <div class="stat-title">Total Friends</div>
-                <div class="stat-value text-[#cc1a36]">30</div>
+
+                <span class="countdown font-mono text-2xl">
+                    <span id="friend-count" style="--value: 0;"></span>
+                </span>
             </div>
+
+            <script>
+                const el = document.getElementById("friend-count");
+                const target = 30;
+                const duration = 30000;
+
+                let startTime = null;
+
+                function animateCounter(timestamp) {
+                    if (!startTime) startTime = timestamp;
+                    const progress = timestamp - startTime;
+
+                    const current = Math.min(
+                        Math.floor((progress / duration) * target),
+                        target
+                    );
+
+                    el.style.setProperty("--value", current);
+
+                    if (progress < duration) {
+                        requestAnimationFrame(animateCounter);
+                    }
+                }
+
+                requestAnimationFrame(animateCounter);
+            </script>
 
             <div class="stat min-w-[180px]">
                 <div class="stat-title">Category</div>
-                <select
+                <select id="categorySelect"
                     class="select select-sm select-bordered w-full !outline-none !ring-0 !ring-offset-0 focus:!outline-none focus:!ring-0 focus:!ring-offset-0 focus:!shadow-none">
                     <option disabled selected>Choose</option>
                     <option>University (2023-running)</option>
                     <option>College (2020-2022)</option>
                     <option>School (2014-2020)</option>
                 </select>
+
+                <script>
+                    document.addEventListener("DOMContentLoaded", () => {
+                        const select = document.getElementById("categorySelect");
+                        if (!select) return;
+
+                        const pageMap = {
+                            all: "main.html",
+                            school: "main.html",
+                            college: "main.html",
+                            office: "main.html",
+                            university: "university.html"
+                        };
+
+                        select.addEventListener("change", function () {
+                            const value = (this.value || "all").trim().toLowerCase();
+                            const page = pageMap[value] || "main.html";
+
+                            window.location.href = `./${page}?category=${encodeURIComponent(value)}`;
+                        });
+                    });
+                </script>
             </div>
 
             <div class="stat min-w-[140px]">
                 <div class="stat-title">Years Active</div>
-                <div class="stat-value">15</div>
+                <div class="stat-value">5-10</div>
             </div>
 
             <div class="stat min-w-[140px]">
                 <div class="stat-title">Memories</div>
-                <div class="stat-value">120+</div>
+                <div class="stat-value">120<span class="text-[#cc1a36] stat-value">+</span></div>
             </div>
 
         </div>
 
-        <!-- old photo thumbnail -->
+        <!-- old photo & thumbnail -->
         <div class="my-5 text-center">
             <h2 class="mt-9 text-3xl font-black sm:text-4xl">
-                <span class="text-[#cc1a36]">O</span>ld <span class="text-[#cc1a36]">M</span>emories<span
-                    class="text-[#cc1a36]">!</span>
+                <span class="text-[#cc1a36]">O</span>ld <span class="text-[#cc1a36]">M</span>emories!
             </h2>
+            <p class="mt-2 text-sm text-gray-500 italic">
+                Golden days we’ll never forget.
+            </p>
         </div>
         <div class="mt-6 flex gap-2 overflow-x-auto pb-3 snap-x snap-mandatory">
             <!-- Image 1 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 1.jpeg" alt="Memory 1" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 1.jpg" alt="Memory 1" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 2 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 2.jpeg" alt="Memory 2" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 2.jpg" alt="Memory 2" class="old-photo w-52 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 3 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 3.jpeg" alt="Memory 3" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 3.jpg" alt="Memory 3" class="old-photo w-52 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 4 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 4.jpeg" alt="Memory 4" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
-             object-cover object-[50%_15%]
-             shadow-md hover:scale-105 transition duration-300" />
-            </div>
-
-            <!-- Image 5 -->
-            <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 5.jpeg" alt="Memory 5" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 4.jpg" alt="Memory 4" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
 
             <!-- Image 6 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 6.jpeg" alt="Memory 6" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 6.jpg" alt="Memory 6" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 7 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 7.jpeg" alt="Memory 7" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 7.jpg" alt="Memory 7" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 8 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 8.jpeg" alt="Memory 8" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 8.jpg" alt="Memory 8" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 9 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 9.jpeg" alt="Memory 9" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 9.jpg" alt="Memory 9" class="old-photo w-52 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 10 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 10.jpg" alt="Memory 10" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 10.jpg" alt="Memory 10" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 11 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 11.jpg" alt="Memory 11" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 11.jpg" alt="Memory 11" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
 
             <!-- Image 12 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 12.jpg" alt="Memory 12" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 12.jpg" alt="Memory 12" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 13 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/photo 13.jpg" alt="Memory 13" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 13.jpg" alt="Memory 13" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 14 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/old.limon.jpg" alt="Memory 14" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 14.jpg" alt="Memory 14" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 15 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/grp.jpg" alt="Memory 15" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 15.jpg" alt="Memory 15" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 16 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/grp 2.jpg" alt="Memory 16" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 16.jpg" alt="Memory 16" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 17 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/grp 3.jpg" alt="Memory 17" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 17.jpg" alt="Memory 17" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 18 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/grp 4.jpg" alt="Memory 18" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 18.jpg" alt="Memory 18" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
-
             <!-- Image 19 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/grp 5.jpg" alt="Memory 19" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 19.jpg" alt="Memory 19" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 20 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 20.jpg" alt="Memory 20" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 21 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 21.jpg" alt="Memory 21" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 22 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 22.jpg" alt="Memory 22" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+            <!-- Image 23 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 23.jpg" alt="Memory 23" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
 
-            <!-- Image 20 -->
+            <!-- Image 24 -->
             <div class="flex items-center justify-center flex-shrink-0 snap-start">
-                <img src="./assets/grp 6.jpg" alt="Memory 20" class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl
+                <img src="./assets/OP 24.jpg" alt="Memory 24" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
              object-cover object-[50%_15%]
              shadow-md hover:scale-105 transition duration-300" />
             </div>
+
+            <!-- Image 25 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 25.jpg" alt="Memory 25" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 26 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 26.jpg" alt="Memory 26" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 27 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 27.jpg" alt="Memory 27" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 28 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 28.jpg" alt="Memory 28" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 29 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 29.jpg" alt="Memory 29" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 30 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 30.jpg" alt="Memory 30" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 31 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 31.jpg" alt="Memory 31" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
+            <!-- Image 32 -->
+            <div class="flex items-center justify-center flex-shrink-0 snap-start">
+                <img src="./assets/OP 32.jpg" alt="Memory 32" class="old-photo w-48 h-48 sm:w-40 sm:h-40 rounded-2xl
+             object-cover object-[50%_15%]
+             shadow-md hover:scale-105 transition duration-300" />
+            </div>
+
         </div>
 
         <!-- teacher's section -->
         <div class="border border-[#cc1a36] bg-[#cc1a3615] rounded-xl p-4 mt-10">
             <div class="my-2 text-center">
                 <h2 class="mt-2 flex items-center justify-center gap-2 text-3xl font-black text-gray-900 sm:text-4xl">
-                    <img src="./assets/teacher.png" alt="teacher icon" class="h-10 w-10" />
+                    <img src="https://cdn-icons-png.flaticon.com/128/16584/16584868.png" alt="teacher icon"
+                        class="h-10 w-10" />
                     Honorable Teachers
                 </h2>
                 <p class="mt-2 text-sm text-gray-500 italic">
@@ -307,7 +612,7 @@
             <!-- Buttons -->
             <div class="mt-6 flex justify-center">
                 <button id="btn-teacher"
-                    class="btn rounded-full w-full max-w-md px-8 py-4 text-base font-normal sm:text-lg gap-3 justify-center bg-[#cc1a3615] text-gray-800 border border-[#cc1a3630] hover:bg-[#cc1a36] hover:text-white hover:shadow-2xl transition-all duration-300">
+                    class="btn rounded-full w-full max-w-md px-8 py-4 text-base font-normal sm:text-lg gap-3 justify-center bg-[#cc1a36] border border-[#cc1a3630] text-white hover:shadow-2xl transition-all duration-300">
                     Explore Teachers
                 </button>
             </div>
@@ -325,12 +630,122 @@
                     Select a category to explore memories
                 </p>
             </div>
-            <!-- search bar -->
-            <div class="w-32 p-2">
-                <input type="text" placeholder="Search friend..."
-                    class="w-full bg-transparent border-0 border-b border-gray-300 py-1.5 text-sm text-gray-700 focus:border-[#cc1a36] focus:outline-none" />
+            <div class="relative w-full max-w-xs">
+                <div class="px-2 flex items-center gap-1 border-b border-gray-300 focus-within:border-[#cc1a36]">
+                    <i class="fa fa-search text-gray-500 text-sm"></i>
+                    <input id="searchInput" type="text" placeholder="Search friend..."
+                        class="w-full bg-transparent border-0 py-1.5 text-sm text-gray-700 focus:outline-none" />
+                </div>
+
+                <!-- <div id="suggestBox" class="absolute left-0 right-0 top-full mt-2 hidden
+         rounded-xl bg-white/95 backdrop-blur-md
+         shadow-2xl ring-1 ring-black/5
+         overflow-hidden z-50">
+                </div> -->
+
+                <div id="suggestBox" class="absolute left-0 top-full mt-2 w-full hidden
+         rounded-2xl bg-white/95 backdrop-blur-md
+         shadow-2xl ring-1 ring-black/5 z-50
+         max-h-64 overflow-y-auto overscroll-contain
+         scroll-smooth">
+                </div>
+
             </div>
+
         </div>
+
+        <!-- <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const input = document.getElementById("searchInput");
+                const box = document.getElementById("suggestBox");
+
+                // ✅ তোমার friend নামগুলো এখানে বসাও (30টা নাম)
+                const friends = [
+                    "Limon Reza",
+                    "Rashedul Islam",
+                    "Md. Ebrahim",
+                    "Md. Sojib",
+                    "Md. Rabby",
+                    "Md. Sajjat",
+                    "Kh. Shah'Naj",
+                    "Mili Akter Mitu",
+                    "Mst. Sadia",
+                    "Mst. Sriti",
+                    "S.M Ashik",
+                    "Md. Aiubnobi",
+                    "Md. Munna",
+                    "Md. Samiul",
+                    "Md. Firoz"
+                    // ...baki gula add koro
+                ];
+
+                function renderSuggestions(list) {
+                    if (list.length === 0) {
+                        box.classList.add("hidden");
+                        box.innerHTML = "";
+                        return;
+                    }
+
+                    box.classList.remove("hidden");
+                    box.innerHTML = list.slice(0, 8).map(name => `
+        <button type="button"
+          class="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 transition"
+          data-name="${name}">
+          ${name}
+        </button>
+      `).join("");
+                }
+
+                // ✅ typing করলে suggestion show করবে
+                input.addEventListener("input", function () {
+                    const v = input.value.toLowerCase().trim();
+
+                    if (v.length < 2) { // 2 letter এর আগে show করবে না
+                        renderSuggestions([]);
+                        return;
+                    }
+
+                    const matched = friends.filter(n =>
+                        n.toLowerCase().split(" ").some(w => w.startsWith(v)) // word-wise match
+                    );
+
+                    renderSuggestions(matched);
+                });
+
+                // ✅ suggestion click করলে input এ বসবে + redirect
+                box.addEventListener("click", function (e) {
+                    const btn = e.target.closest("button[data-name]");
+                    if (!btn) return;
+
+                    const name = btn.dataset.name;
+                    input.value = "";            // immediately clear
+                    box.classList.add("hidden"); // hide box
+                    window.location.href = `./main.html?q=${encodeURIComponent(name)}`;
+                });
+
+                // ✅ Enter press -> redirect
+                input.addEventListener("keydown", function (e) {
+                    if (e.key === "Enter") {
+                        e.preventDefault();
+                        const q = input.value.trim();
+                        input.value = "";
+                        box.classList.add("hidden");
+                        window.location.href = `./main.html?q=${encodeURIComponent(q)}`;
+                    }
+                    if (e.key === "Escape") {
+                        box.classList.add("hidden");
+                    }
+                });
+
+                // ✅ বাইরে click করলে dropdown hide
+                document.addEventListener("click", function (e) {
+                    if (!e.target.closest(".relative")) {
+                        box.classList.add("hidden");
+                    }
+                });
+            });
+        </script> -->
+
 
         <!-- Sample card section -->
         <section>
@@ -339,44 +754,60 @@
                 <span class="text-[#cc1a36]">Pre</span><span>view</span>
             </p>
 
-            <div class="mt-4 mx-auto grid max-w-4xl grid-cols-3 gap-3 place-items-center">
-                <!-- Card 1 -->
+            <div class="mt-4 mx-auto grid max-w-6xl grid-cols-3 md:grid-cols-6 gap-3 place-items-center">
+                <!-- Card 1 (always show) -->
                 <div class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/shahnaz.JPG.jpeg" alt="Kh Shahnaz"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Kh Shahnaz
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        HSC ’22
-                    </p>
+                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">Kh Shahnaz</p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">SSC ’22</p>
                 </div>
 
-                <!-- Card 2 -->
+                <!-- Card 2 (always show) -->
                 <div class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/tanjil.JPG.jpeg" alt="Tanjil Ahmed"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Tanjil Ahmed
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        HSC ’22
-                    </p>
+                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">Tanjil Ahmed</p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">HSC ’22</p>
                 </div>
 
-                <!-- Card 3 -->
+                <!-- Card 3 (always show) -->
                 <div class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/zafor.jpeg" alt="Abu Zafor"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Abu Zafor
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        Uni ’23 – Present
-                    </p>
+                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">Abu Zafor</p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">Uni ’23 – Present</p>
                 </div>
 
-            </div>
+                <!-- Card 4 (hide on mobile) -->
+                <div
+                    class="hidden md:flex card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/limon-exp-img.jpeg" alt="Abu Zafor"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">Limon Reza</p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">SSC ’20 </p>
+
+                </div>
+
+                <!-- Card 5 (hide on mobile) -->
+                <div
+                    class="hidden md:flex card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/firoj.jpg" alt="Abu Zafor"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">Md Firoz</p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">SSC ’20</p>
+
+                </div>
+
+                <!-- Card 5 (hide on mobile) -->
+                <div
+                    class="hidden md:flex card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/rabby.jpg" alt="Abu Zafor"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">Md Rabby</p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">SSC ’20</p>
+
+                </div>
         </section>
 
         <!-- Friends btn -->
@@ -399,22 +830,17 @@
 
     <!-- FOOTER -->
     <footer class="main bg-[#07123f] text-white mt-10">
-        <!-- Top Footer -->
         <div class="w-full max-w-7xl mx-auto px-4 py-14">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
-                <!-- Left: Stay Connected -->
                 <div>
                     <h2 class="text-2xl md:text-3xl font-extrabold tracking-wide uppercase">
-                        FRIENDZONE MEMORIES
+                        FriendZone Batch 2020
                     </h2>
 
                     <div class="mt-4 space-y-1 text-sm text-white/80 font-thin leading-7">
-                        <p>A home for school, college & university friends <br>
-                            Relive moments, share stories and stay connected
-                        </p>
+                        <p>A place where our journey began and memories live forever.</p>
                     </div>
 
-                    <!-- Social Icons -->
                     <h2 class="text-sm font-semibold tracking-widest uppercase text-white/80 mt-6">
                         Follow & Connect
                     </h2>
@@ -422,31 +848,33 @@
                         <a class="btn btn-outline border-none btn-circle btn-md text-white bg-white/5 hover:bg-white/20 hover:ring-2 hover:ring-white/30 transition-all duration-300"
                             href="https://www.facebook.com/share/1DGvsufD9N/?mibextid=wwXIfr" target="_blank"
                             rel="noopener noreferrer">
-                            <img src="./assets/facebook.png" alt="Facebook" class="w-9 h-9 object-contain" />
+                            <img src="https://cdn-icons-png.flaticon.com/128/145/145802.png" alt="Facebook"
+                                class="w-9 h-9 object-contain" />
                         </a>
 
                         <a class="btn btn-outline border-none btn-circle btn-md text-white bg-white/5 hover:bg-pink-500/30 hover:ring-2 hover:ring-pink-400/40 transition-all duration-300"
                             href="https://www.instagram.com/limon4reza000?igsh=MXJxMjliem9rNmxtaQ%3D%3D&utm_source=qr"
                             target="_blank" rel="noopener noreferrer">
-                            <img src="./assets/instagram.png" alt="Instagram" class="w-9 h-9 object-contain" />
+                            <img src="https://cdn-icons-png.flaticon.com/128/3670/3670125.png" alt="Instagram"
+                                class="w-9 h-9 object-contain" />
                         </a>
 
                         <a class="btn btn-outline border-none btn-circle btn-md text-white bg-white/5 hover:bg-emerald-500/30 hover:ring-2 hover:ring-emerald-400/40 transition-all duration-300"
                             href="mailto:limon4reza000@gmail.com">
-                            <img src="./assets/email.png" alt="Email" class="w-9 h-9 object-contain" />
+                            <img src="https://cdn-icons-png.flaticon.com/128/552/552486.png" alt="Email"
+                                class="w-9 h-9 object-contain" />
                         </a>
                     </div>
                 </div>
 
-                <!-- Right: Support Center -->
                 <div class="md:flex md:justify-end">
                     <div class="w-full md:w-[420px] border border-white/25 rounded-xl p-5 bg-white/5">
                         <h2
                             class="text-2xl md:text-3xl font-extrabold tracking-wide uppercase text-center md:text-right">
-                            COMMUNITY HUB
+                            Stay Connected
                         </h2>
                         <p class="text-sm opacity-70 mt-2 text-center md:text-right">
-                            Join our official friends groups and stay connected.
+                            Join our official groups and keep the bond alive.
                         </p>
 
                         <!-- grp-1 whatsApp-->
@@ -476,7 +904,8 @@
                         <div
                             class="mt-4 flex items-center gap-4 border border-white/20 rounded-xl p-4 bg-transparent hover:bg-white/10 hover:border-white/40 transition">
                             <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
-                                <img src="./assets/messenger-icon.png" alt="Messenger" class="w-6 h-6 object-contain" />
+                                <img src="https://cdn-icons-png.flaticon.com/128/15047/15047496.png" alt="Messenger"
+                                    class="w-6 h-6 object-contain" />
                             </div>
 
                             <div class="flex-1">
@@ -500,16 +929,33 @@
             </div>
         </div>
 
-        <!-- Copyright Bar -->
         <div class="border-t border-white/10">
             <div class="max-w-7xl mx-auto px-4 py-4 text-center text-base text-white/80">
-                © FriendZone 2026 • Developed by <span class="whitespace-nowrap font-normal text-lg">Limon Reza</span>
+                © FriendZone Batch 2020 • Developed by <span class="whitespace-nowrap font-normal text-lg">Limon
+                    Reza</span>
 
             </div>
         </div>
     </footer>
 
     <script src="./script/schoolFriends.js"></script>
+    <script src="./script/indexSearch.js"></script>
 </body>
+
+<!-- Lightbox -->
+<div id="lightbox" class="fixed inset-0 z-[9999] hidden bg-black/90">
+
+    <!-- close -->
+    <button id="closeLightbox"
+        class="absolute top-48 sm:top-4 right-4 z-[10000] text-white text-4xl font-bold leading-none">
+        &times;
+    </button>
+
+    <!-- center layer -->
+    <div class="lightbox-center absolute inset-0 flex items-center justify-center p-4">
+        <img id="lightboxImg" class="max-w-[92vw] max-h-[82svh] object-contain rounded-2xl shadow-2xl select-none"
+            alt="Preview" />
+    </div>
+</div>
 
 </html>

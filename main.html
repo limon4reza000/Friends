@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>school friends</title>
+    <title>Our School Circle</title>
+    <link rel="icon" href="">
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./style/style.css">
@@ -16,380 +17,725 @@
         <nav id="navbar" class="fixed top-0 left-0 z-50 w-full
            bg-white/70 backdrop-blur-lg
            transition-all duration-300">
-            <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
-                <img class="w-28 sm:w-36" src="./assets/friendsZone logo.png" alt="Logo" />
+            <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
+                <a href="./index.html">
+                    <img class="w-32 sm:w-36 cursor-pointer" src="./assets/b-2020.png" alt="Logo" />
+                </a>
 
-                <button class="btn rounded-full bg-[#cc1a36] text-white">
+                <!-- <button id="btn-explore" class="btn rounded-full bg-[#cc1a36] text-white">
                     Explore Memories
-                </button>
+                </button> -->
+                <a href="/explore.html" class="btn rounded-full bg-[#cc1a36] text-white">
+                    Explore Memories
+                </a>
+
+                <!-- title -->
+                <div class="fixed top-16 left-0 w-full z-40 bg-white py-4 shadow-md">
+                    <h2 class="text-center text-2xl font-black text-gray-900 sm:text-4xl">
+                        Our School Circle
+                    </h2>
+                </div>
             </div>
         </nav>
 
-        <!-- spacer (important for fixed nav) -->
         <div class="h-[72px]"></div>
     </header>
 
-    <main>
-        <section class="flex justify-center my-4 px-4">
-            <div class="mt-4 mx-auto grid max-w-4xl grid-cols-3 md:grid-cols-6 gap-3 place-items-center">
+    <main class="mt-16">
+        <section class="flex justify-center mb-4 px-4">
+            <div class="mt-4 mx-auto grid max-w-4xl grid-cols-3 md:grid-cols-6 gap-2 place-items-center">
+                
                 <!-- Card 1: Limon -->
-                <div id="card1" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card1" data-category="school"
+                    class=" friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/limon.jpg" alt="Limon Reza"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Limon <span class="text-[#fd6103]">Reza</span>
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+
+                    <a href="#" data-id="1"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+
                 </div>
 
                 <!-- Card 2: Rashedul -->
-                <div id="card2" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card2" data-category="school"
+                    class=" friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/rashedul.jpg" alt="Rashedul"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Rashedul Islam
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+
+                    <a href="#" data-id="2"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+
                 </div>
 
                 <!-- Card 3: Ebrahim -->
-                <div id="card3" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card3" data-category="school"
+                    class=" friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/ebrahim.jpg" alt="Ebrahim"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Md. Ebrahim
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+                    
+                    <a href="#" data-id="3"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
                 </div>
 
                 <!-- Card 4: Sojib -->
-                <div id="card4" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card4" data-category="school"
+                    class=" friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/sojib.jpg" alt="Sojib"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Md. Sojib
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+
+                    <a href="#" data-id="4"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+
                 </div>
 
                 <!-- Card 5: Rabby-->
-                <div id="card5" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card5" data-category="school"
+                    class=" friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/rabby.jpg" alt="Rabby"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Md. Rabby
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+                    
+                    <a href="#" data-id="5"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
                 </div>
 
                 <!-- Card 6: Sajjat -->
-                <div id="card6" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card6" data-category="school"
+                    class=" friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/sajjat.jpg" alt="Sajjat"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Md. Sajjat
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+                    
+                    <a href="#" data-id="6"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
                 </div>
 
                 <!-- Card 7: Shahnaz -->
-                <div id="card7" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card7" data-category="school"
+                    class=" friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets//shahnaz.JPG.jpeg" alt="Shah'Naj"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Kh. Shah'Naj
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+                    
+                    <a href="#" data-id="7"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
                 </div>
 
                 <!-- Card 8: Mili -->
-                <div id="card8" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card8" data-category="school"
+                    class=" friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets/mili.jpeg" alt="Mili"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Mili Akter Mitu
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+                    
+                    <a href="#" data-id="8"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
                 </div>
 
-                <!-- Card 9: Sadia -->
-                <div id="card9" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Sadia"
+                <!-- Card 9: Shakil -->
+                <div id="card9" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/shakil-b.jpeg" alt="Shakil"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Mst. Sadia
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 10: Sriti -->
-                <div id="card10" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Sriti"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Mst. Sriti
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 11: Ashik -->
-                <div id="card11" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets/ashik.jpg" alt="Ashik"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        S.M Ashik
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 12: Aiubnobi -->
-                <div id="card12" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets/aiub.jpg" alt="Aiubnobi"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Md. Aiubnobi
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 13: Munna -->
-                <div id="card13" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Munna"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Md. Munna
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 14: Samiul -->
-                <div id="card14" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets/samiul.jpg" alt="Samiul"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Md. Samiul
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 15: Firoz -->
-                <div id="card15" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets/firoj.jpg" alt="Firoz"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Md. Firoz
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 16: Reshmi -->
-                <div id="card16" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets/resmi.jpeg" alt="Reshmi"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Mst. Reshmi
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 17: Manik -->
-                <div id="card17" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets/manik.jpg" alt="Manik"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Md. Manik
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 18: khan shakil -->
-                <div id="card18" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Shakil"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        খান সাহেব
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 19: Siam -->
-                <div id="card19" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Siam"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Md. Siam
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 20: Rasel -->
-                <div id="card20" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Rasel"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Md. Rasel
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 21: Ratin -->
-                <div id="card21" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Ratin"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Md. Ratin
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 22: Nurjahan -->
-                <div id="card22" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Nurjahan"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Mst. Nurjahan
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 23: Jenny -->
-                <div id="card23" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets/jenny.jpeg" alt="Jenny"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Jenny Sheikh
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 24: Juli -->
-                <div id="card24" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Juli"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Mst. Juli
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 25: Likhi -->
-                <div id="card25" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Likhi"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Mst. Likhi
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 26: Sumita -->
-                <div id="card26" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Sumita"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Mst. Sumita
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 27: arif -->
-                <div id="card27" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Shakil"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
-                        Md. Arif
-                    </p>
-                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
-                        SSC ’20
-                    </p>
-                </div>
-
-                <!-- Card 28: Shakil -->
-                <div id="card28" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
-                    <img src="./assets" alt="Shakil"
-                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Md. Shakil
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+                    
+                    <a href="#" data-id="9"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 10: Munna -->
+                <div id="card10" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/munna.jpeg" alt="Munna"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Md. Munna
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="10"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 11: Ashik -->
+                <div id="card11" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/ashik.jpg" alt="Ashik"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        S.M Ashik
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                   
+                    <a href="#" data-id="11"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 12: Aiubnobi -->
+                <div id="card12" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/aiub.jpg" alt="Aiubnobi"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Md. Aiubnobi
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="12"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 13: manik -->
+                <div id="card13" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/manik.jpg" alt="Manik"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Md. Manik
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="13"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 14: Samiul -->
+                <div id="card14" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/samiul.jpg" alt="Samiul"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Md. Samiul
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="14"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 15: Firoz -->
+                <div id="card15" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/firoj.jpg" alt="Firoz"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Md. Firoz
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+
+                    <a href="#" data-id="15"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 16: Reshmi -->
+                <div id="card16" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/resmi.jpeg" alt="Reshmi"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Mst. Reshmi
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="16"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 17: jenny -->
+                <div id="card17" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/jenny.jpeg" alt="Jenny"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Jenny Sheikh
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="17"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 18: khan shakil -->
+                <div id="card18" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/khan.jpg" alt="Shakil"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Khan Shakil
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="18"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 19: Siam -->
+                <div id="card19" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets" alt="Siam"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Md. Siam
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="19"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 20: Rasel -->
+                <div id="card20" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets" alt="Rasel"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Md. Rasel
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="20"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 21: Ratin -->
+                <div id="card21" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets" alt="Ratin"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Md. Ratin
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="21"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 22: Nurjahan -->
+                <div id="card22" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets" alt="Nurjahan"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Mst. Nurjahan
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="22"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 23: srity -->
+                <div id="card23" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets" alt="Sriti"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Mst. Sriti
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="23"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 24: Juli -->
+                <div id="card24" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets" alt="Juli"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Mst. Juli
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="24"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 25: Likhi -->
+                <div id="card25" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets" alt="Likhi"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Mst. Likhi
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="25"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 26: Sumita -->
+                <div id="card26" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets" alt="Sumita"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Mst. Sumita
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="26"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 27: arif -->
+                <div id="card27" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets/arif.jpg" alt="Shakil"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Md. Arif
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="27"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Card 28: Sadia -->
+                <div id="card28" data-category="school"
+                    class=" friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                    <img src="./assets" alt="Sadia"
+                        class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
+                        Mst. Sadia
+                    </p>
+                    <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
+                        SSC ’20
+                    </p>
+                    
+                    <a href="#" data-id="28"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
                 </div>
 
                 <!-- Card 29: Bristi -->
-                <div id="card29" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card29" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets" alt="Bristi"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Mst. Bristi
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+                    
+                    <a href="#" data-id="29"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
                 </div>
 
                 <!-- Card 30: arjina -->
-                <div id="card30" class="card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
+                <div id="card30" data-category="school"
+                    class="friend-card card bg-base-100 shadow-md p-6 w-full max-w-[170px] items-center text-center">
                     <img src="./assets" alt="arjina"
                         class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top mx-auto mb-2" />
-                    <p class="text-sm sm:text-base font-bold whitespace-nowrap">
+                    <p class="friend-name text-sm sm:text-base font-bold whitespace-nowrap">
                         Mst. Arjina
                     </p>
                     <p class="text-sm sm:text-base font-bold text-[#cc1a36] whitespace-nowrap">
                         SSC ’20
                     </p>
+                    
+                    <a href="#" data-id="30"
+                        class="learn-more-btn inline-flex flex-col items-center mt-2 gap-1 font-bold tracking-wide text-xs text-gray-800 whitespace-nowrap group">
+                        Explore More
+
+                        <span class="relative h-[2px] w-16 bg-gray-300 overflow-hidden rounded-full">
+                            <span
+                                class="absolute left-0 top-0 h-full w-full bg-[#cc1a36] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
                 </div>
 
             </div>
@@ -398,22 +744,17 @@
 
     <!-- FOOTER -->
     <footer class="main bg-[#07123f] text-white mt-10">
-        <!-- Top Footer -->
         <div class="w-full max-w-7xl mx-auto px-4 py-14">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
-                <!-- Left: Stay Connected -->
                 <div>
                     <h2 class="text-2xl md:text-3xl font-extrabold tracking-wide uppercase">
-                        FRIENDZONE MEMORIES
+                        FriendZone Batch 2020
                     </h2>
 
                     <div class="mt-4 space-y-1 text-sm text-white/80 font-thin leading-7">
-                        <p>A home for school, college & university friends <br>
-                            Relive moments, share stories and stay connected
-                        </p>
+                        <p>A place where our journey began and memories live forever.</p>
                     </div>
 
-                    <!-- Social Icons -->
                     <h2 class="text-sm font-semibold tracking-widest uppercase text-white/80 mt-6">
                         Follow & Connect
                     </h2>
@@ -421,31 +762,33 @@
                         <a class="btn btn-outline border-none btn-circle btn-md text-white bg-white/5 hover:bg-white/20 hover:ring-2 hover:ring-white/30 transition-all duration-300"
                             href="https://www.facebook.com/share/1DGvsufD9N/?mibextid=wwXIfr" target="_blank"
                             rel="noopener noreferrer">
-                            <img src="./assets/facebook.png" alt="Facebook" class="w-9 h-9 object-contain" />
+                            <img src="https://cdn-icons-png.flaticon.com/128/145/145802.png" alt="Facebook"
+                                class="w-9 h-9 object-contain" />
                         </a>
 
                         <a class="btn btn-outline border-none btn-circle btn-md text-white bg-white/5 hover:bg-pink-500/30 hover:ring-2 hover:ring-pink-400/40 transition-all duration-300"
                             href="https://www.instagram.com/limon4reza000?igsh=MXJxMjliem9rNmxtaQ%3D%3D&utm_source=qr"
                             target="_blank" rel="noopener noreferrer">
-                            <img src="./assets/instagram.png" alt="Instagram" class="w-9 h-9 object-contain" />
+                            <img src="https://cdn-icons-png.flaticon.com/128/3670/3670125.png" alt="Instagram"
+                                class="w-9 h-9 object-contain" />
                         </a>
 
                         <a class="btn btn-outline border-none btn-circle btn-md text-white bg-white/5 hover:bg-emerald-500/30 hover:ring-2 hover:ring-emerald-400/40 transition-all duration-300"
                             href="mailto:limon4reza000@gmail.com">
-                            <img src="./assets/email.png" alt="Email" class="w-9 h-9 object-contain" />
+                            <img src="https://cdn-icons-png.flaticon.com/128/552/552486.png" alt="Email"
+                                class="w-9 h-9 object-contain" />
                         </a>
                     </div>
                 </div>
 
-                <!-- Right: Support Center -->
                 <div class="md:flex md:justify-end">
                     <div class="w-full md:w-[420px] border border-white/25 rounded-xl p-5 bg-white/5">
                         <h2
                             class="text-2xl md:text-3xl font-extrabold tracking-wide uppercase text-center md:text-right">
-                            COMMUNITY HUB
+                            Stay Connected
                         </h2>
                         <p class="text-sm opacity-70 mt-2 text-center md:text-right">
-                            Join our official friends groups and stay connected.
+                            Join our official groups and keep the bond alive.
                         </p>
 
                         <!-- grp-1 whatsApp-->
@@ -475,7 +818,8 @@
                         <div
                             class="mt-4 flex items-center gap-4 border border-white/20 rounded-xl p-4 bg-transparent hover:bg-white/10 hover:border-white/40 transition">
                             <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
-                                <img src="./assets/messenger-icon.png" alt="Messenger" class="w-6 h-6 object-contain" />
+                                <img src="https://cdn-icons-png.flaticon.com/128/15047/15047496.png" alt="Messenger"
+                                    class="w-6 h-6 object-contain" />
                             </div>
 
                             <div class="flex-1">
@@ -499,10 +843,9 @@
             </div>
         </div>
 
-        <!-- Copyright Bar -->
         <div class="border-t border-white/10">
             <div class="max-w-7xl mx-auto px-4 py-4 text-center text-base text-white/80">
-                © FriendZone 2026 • Developed by <span class="whitespace-nowrap font-normal text-lg">Limon Reza</span>
+                © FriendZone Batch 2020 • Developed by <span class="whitespace-nowrap font-normal text-lg">Limon Reza</span>
 
             </div>
         </div>
@@ -510,6 +853,8 @@
 
     <!-- <script src="./script/toggle.js"></script> -->
     <script src="./script/main.js"></script>
+    <script src="./script/search.js"></script>
+    <!-- <script src="./script/schoolFriends.js"></script> -->
 </body>
 
 </html>

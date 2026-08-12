@@ -5,3 +5,10 @@
   font-weight: 400;
   font-style: normal;
 }
+
+
+/* photo gallery */
+.lightbox-center {
+  height: calc(var(--vh, 1vh) * 100);
+}
+
